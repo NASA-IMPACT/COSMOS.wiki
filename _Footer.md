@@ -1,1 +1,1 @@
-[https://sde-indexing-helper.nasa-impact.net/](SDE Indexing Helper)
+[SDE Indexing Helper](sde-indexing-helper.nasa-impact.net)
