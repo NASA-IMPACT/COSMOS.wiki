@@ -25,7 +25,7 @@ Follow steps, 1, 2, 3 from above.
 
 5. This will upload one large zipped json file to the S3 bucket [here](https://s3.console.aws.amazon.com/s3/buckets/sde-ingest-static-files?region=us-east-1&prefix=scraped_urls_all/&showversions=false).
 
-6. Log into the server and navigate to `sde_indexing_helper` run `drun /bin/bash`. Then inside the docker run `python manage.py load_urls_from_s3`
+6. Log into the `sde_indexing_helper` server and navigate to the folder `sde_indexing_helper`. Run `drun /bin/bash`. Then inside the docker run `python manage.py load_urls_from_s3`
 
 
 If you spot something in the pipeline or this documentation that can be optimized, be the change you wish to see in the world. :D
