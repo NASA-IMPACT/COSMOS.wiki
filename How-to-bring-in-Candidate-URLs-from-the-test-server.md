@@ -1,4 +1,4 @@
-# Bring in selected collections:
+# Bringing in selected collections
 
 1. Log into the test server (bastion)
 
@@ -13,7 +13,7 @@
 6. This will upload zipped json files to the S3 bucket [here](https://s3.console.aws.amazon.com/s3/buckets/sde-ingest-static-files?region=us-east-1&prefix=scraped_urls/&showversions=false).
 
 
-# Bring in everything on the test server:
+# Bringing in everything on the test server
 
 Follow steps, 1, 2, 3 from above.
 
