@@ -22,4 +22,4 @@ Follow steps, 1, 2, 3 from above.
 5. This will upload one large zipped json file to the S3 bucket [here](https://s3.console.aws.amazon.com/s3/buckets/sde-ingest-static-files?region=us-east-1&prefix=scraped_urls_all/&showversions=false).
 
 
-If you see something in the pipeline that can be optimized, be the change you wish to see in the world. :D
+If you spot something in the pipeline or this documentation that can be optimized, be the change you wish to see in the world. :D
