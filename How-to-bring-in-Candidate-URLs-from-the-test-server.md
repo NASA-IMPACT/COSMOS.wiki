@@ -1,4 +1,4 @@
-# Bringing in selected collections
+# Bringing in select collections
 
 1. Log into the test server (bastion)
 
