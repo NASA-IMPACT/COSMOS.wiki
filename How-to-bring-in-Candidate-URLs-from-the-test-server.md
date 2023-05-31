@@ -1,0 +1,12 @@
+1. Log into the test server (bastion)
+
+2. From the bastion, RDP into the following server 10.51.14.135
+
+3. On the server, open up Anaconda Powershell Prompt (miniconda3) and navigate to E:\sde-indexing-helper\config_generation
+
+4. Find python file called get_csv_for_all_sources.py and on the list called `COLLECTIONS_TO_UPLOAD` put a list of collection config folders. 
+
+4. Run `python get_csv_for_all_sources.py` 
+
+5. This will upload zipped json files to the S3 bucket [here](https://s3.console.aws.amazon.com/s3/buckets/sde-ingest-static-files?region=us-east-1&prefix=scraped_urls/&showversions=false).
+
