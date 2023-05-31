@@ -6,7 +6,7 @@
 
 3. On the server, open up Anaconda Powershell Prompt (miniconda3) and navigate to E:\sde-indexing-helper\config_generation
 
-4. Find python file called get_csv_for_all_sources.py and on the list called `COLLECTIONS_TO_UPLOAD` put a list of collection config folders. 
+4. Find python file called get_csv_for_all_sources.py and, in the list called `COLLECTIONS_TO_UPLOAD`, add a list of collection config folders. 
 
 5. Run `python get_csv_for_all_sources.py` 
 
