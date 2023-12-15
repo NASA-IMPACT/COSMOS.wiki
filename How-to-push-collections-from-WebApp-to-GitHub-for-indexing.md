@@ -14,4 +14,4 @@ An alias has already been set in place fro you to use to achieve this. Just type
 
 Execute the command `python scripts/push_curated_collections_to_github.py` to run the script.
 
-Running this script pushes all the collection source codes that have a workflow status of _CURATED_ to GitHub and creates a branch called _automated-webapp-changes_. If you wish to push other collections instead, you could always go in and change the filtering statement within this script and push those respective colelctions instead. 
+Running this script pushes all the collection source codes that have a workflow status of _**CURATED**_ to GitHub and creates a branch called _**automated-webapp-changes**_. If you wish to push other collections instead, you could always go in and change the filtering statement within this script and push those respective colelctions instead. 
