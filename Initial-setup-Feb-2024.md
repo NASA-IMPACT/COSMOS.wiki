@@ -28,3 +28,9 @@ create a super user
 python manage.py createsuperuser
 
 how to get collections from the prod server on local
+
+python manage.py shell_plus
+Run this
+
+Collection.purge_and_reset_collections()
+<img width="743" alt="image" src="https://github.com/NASA-IMPACT/sde-indexing-helper/assets/4883631/55c7ee98-8e0b-488a-80e5-8898b0280700">
