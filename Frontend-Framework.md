@@ -1,1 +1,1 @@
-We're using this frontend framework: https://demos.creative-tim.com/material-dashboard/docs/2.1/
+We're using this frontend framework: https://demos.creative-tim.com/material-dashboard/docs/2.1/getting-started/introduction.html
